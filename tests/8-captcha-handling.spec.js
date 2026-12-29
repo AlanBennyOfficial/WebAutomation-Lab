@@ -14,3 +14,4 @@ test('Login with Captcha Handling', async ({ page }) => {
     
     console.log('Login page opened successfully');
 
+});
